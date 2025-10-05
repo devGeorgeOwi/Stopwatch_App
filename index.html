@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Digital Stopwatch</h1>
+        <div class="status-indicator status-cleared" id="statusIndicator">Cleared</div>
+    </div>
+    
+    <div class="time-display">
+        <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>:<span id="milliseconds">00</span>
+    </div>
+    
+    <div class="controls">
+        <button class="btn btn-start" id="startBtn">Start</button>
+        <button class="btn btn-stop" id="stopBtn">Stop</button>
+        <button class="btn btn-reset" id="resetBtn">Reset</button>
+        <button class="btn btn-lap" id="lapBtn">Lap</button>
+        <button class="btn btn-theme" id="themeBtn">Dark Mode</button>
+    </div>
+    
+    <div class="laps-container" id="lapsContainer">
+        <!-- Lap times will be displayed here -->
+    </div>
+
+     <footer>
+        <p>&copy; 2025 George Owoicho Stopwatch App. Inspired by Dania Al-Hakim.</p>
+    </footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
